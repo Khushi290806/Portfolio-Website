@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Khushi Sonak — Full Stack Developer building thoughtful web applications with React, Node.js and modern web technologies."
+    />
+    <meta name="theme-color" content="#090a12" />
+    <script>
+      let savedTheme = null;
+      try {
+        savedTheme = localStorage.getItem("portfolio-theme");
+      } catch (error) {
+        console.warn("Unable to read the saved theme preference.", error);
+      }
+      const initialTheme =
+        savedTheme === "light" || savedTheme === "dark"
+          ? savedTheme
+          : typeof window.matchMedia === "function" &&
+              window.matchMedia("(prefers-color-scheme: light)").matches
+            ? "light"
+            : "dark";
+      document.documentElement.dataset.theme = initialTheme;
+    </script>
+    <title>Khushi Sonak | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#top"
+          ><span class="brand-mark">K<span>.</span></span
+          ><span>khushi<span class="brand-muted">/dev</span></span></a
+        >
+        <button
+          class="nav-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+          >
+            Light Mode
+          </button>
+          <a class="nav-cta" href="mailto:khushisonak89@gmail.com"
+            >Let's talk <span>↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero shell" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">
+            <span class="status-dot"></span> OPEN TO INTERNSHIPS & FREELANCE
+          </p>
+          <h2>
+            I build
+            <span class="gradient-text">full-stack applications </span>
+            that
+            <div class="gradient-text">solve real problems.</div>
+          </h2>
+          <div class="role-line">
+            <span class="mono-mark">&lt;/&gt;</span
+            ><span aria-live="polite">Full Stack Developer</span
+            ><span class="cursor">|</span>
+          </div>
+          <p class="hero-description">
+            A B.Tech IT 3rd-year student who enjoys turning ideas into useful,
+            well-crafted digital experiences — from responsive interfaces to
+            full-stack applications. I'm currently looking for opportunities
+            where I can contribute, learn from a team, and keep building
+            software that solves practical problems.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"
+              >Explore my work <span>↗</span></a
+            ><a class="button button-quiet" href="#contact"
+              >Get in touch <span>→</span></a
+            >
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="visual-orbit orbit-a"></div>
+          <div class="visual-orbit orbit-b"></div>
+          <div class="photo-frame">
+            <img src="image.png" alt="Portrait of Khushi Sonak" />
+          </div>
+          <div class="float-card float-code">
+            <span class="float-label">Enthusiastic</span
+            ><strong>Khushi Sonak</strong
+            ><span class="float-sub">Indore, India</span>
+          </div>
+          <div class="float-card float-stack">
+            <span class="stack-dot"></span
+            ><span>Practical web applications</span>
+          </div>
+          <span class="visual-cross cross-one">+</span
+          ><span class="visual-cross cross-two">+</span>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <h2>
+              Tools I use to<br /><span class="muted-heading"
+                >make things work.</span
+              >
+            </h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-number">01</div>
+              <h3>Frontend</h3>
+              <h5>Interfaces that are responsive, accessible, and clear.</h5>
+              <div class="skill-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span
+                ><span>React</span><span>Tailwind CSS</span
+                ><span>Bootstrap</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-number">02</div>
+              <h3>Backend</h3>
+              <h5>Server-side logic, APIs, and application workflows.</h5>
+              <div class="skill-tags">
+                <span>Node.js</span><span>Express.js</span><span>REST APIs</span
+                ><span>JWT</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-number">03</div>
+              <h3>Databases</h3>
+              <h5>Working with structured and document-based data.</h5>
+              <div class="skill-tags">
+                <span>MongoDB</span><span>Mongoose</span><span>MySQL</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-number">04</div>
+              <h3>Tools & Technologies</h3>
+              <h5>Development workflow and collaborative application tools.</h5>
+              <div class="skill-tags">
+                <span>Git</span><span>GitHub</span><span>Docker</span
+                ><span>VS Code</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="projects">
+        <div class="section-heading project-heading reveal">
+          <div>
+            <h2>Things I've <span class="gradient-text">built.</span></h2>
+          </div>
+          <p class="heading-note">
+            A selection of projects where I explored product thinking, frontend
+            craft, and full-stack development.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/collab.png"
+                alt="Collaborative code editor interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>Collaborative Code Editor</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A shared code-editing experience with real-time document
+                synchronization and a connected-collaborator list.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Monaco</span><span>Yjs</span
+                ><span>Socket.IO</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://collaborative-editor-frontend-fk5v.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View live project <span>↗</span></a
+              >
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Collaborative-Editor"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/fakegram.png"
+                alt="FakeGram social media application interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>FakeGram</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A social media web app where users can create posts, add tags,
+                like content, and delete posts. Built with a React frontend and
+                an Express/MongoDB backend.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Node.js</span><span>Express</span
+                ><span>MongoDB</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://social-media-app-57qv.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View live project <span>↗</span></a
+              >
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Social-Media-App"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/movietool.png"
+                alt="Movie comparison tool interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>Movie Comparison Tool</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A React application that uses the TMDB API to compare movies
+                across ratings, popularity, release dates, and vote counts.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Vite</span><span>TMDB API</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://movie-comparison-tool.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View live project <span>↗</span></a
+              >
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Movie-Comparison-Tool"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/bookstore.png"
+                alt="Online book store interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>Online Book Store</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A book-shopping experience with browsing and search, a local
+                cart, order history, and PDF invoice generation.
+              </p>
+              <div class="project-tags">
+                <span>JavaScript</span><span>Node.js</span><span>Express</span
+                ><span>MySQL</span><span>PDFKit</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Book-Cart"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/prompt.png"
+                alt="Prompt manager Chrome extension interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>Prompt Manager</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A lightweight Chrome extension to save, view, copy, and delete
+                reusable prompts using local browser storage.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Vite</span><span>Chrome APIs</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Prompt-Manager-chrome-extension-"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image-wrap">
+              <img
+                src="project-assets/dashboard.png"
+                alt="Student dashboard interface"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3>Student Dashboard</h3>
+                <span class="project-arrow">↗</span>
+              </div>
+              <p>
+                A task and attendance dashboard built with reusable React
+                components, routing, context, and local storage.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Context API</span
+                ><span>Local Storage</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/Khushi290806/Student-Dashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source code <span>↗</span></a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shell contact-section" id="contact">
+        <div class="contact-card reveal">
+          <div class="contact-orb"></div>
+          <h2>
+            Let's make something<br /><span class="gradient-text"
+              >meaningful.</span
+            >
+          </h2>
+          <p class="contact-copy">
+            I'm open to internship opportunities, freelance projects, and
+            conversations about building useful products.
+          </p>
+          <a
+            class="button button-primary contact-button"
+            href="project-assets/KhushiSonakResume.pdf"
+            download="KhushiSonakResume.pdf"
+            >Download Resume <span>↗</span></a
+          >
+          <div class="social-links">
+            <a
+              href="mailto:khushisonak89@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Email ↗</a
+            >
+            <a
+              href="https://github.com/Khushi290806"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub ↗</a
+            ><a
+              href="https://www.linkedin.com/in/khushi-sonak/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer shell">
+      <a class="brand" href="#top"
+        ><span class="brand-mark">K<span>.</span></span
+        ><span>khushi<span class="brand-muted">/dev</span></span></a
+      >
+      <p>Designed & built with care · © <span id="year"></span> Khushi Sonak</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
