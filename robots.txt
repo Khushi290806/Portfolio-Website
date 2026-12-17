@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khushi290806.github.io/Portfolio-Website/sitemap.xml
